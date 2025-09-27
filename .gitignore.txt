@@ -1,0 +1,19 @@
+# Python temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Dataset (not included in repo)
+Dataset/
+
+# Exclude large model checkpoints
+outputs/*.pth
+
+# Other temporary files
+*.log
+*.cache
+*.swp
+*.swo
