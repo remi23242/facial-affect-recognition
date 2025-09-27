@@ -1,0 +1,1 @@
+-e "Dataset/\noutputs/\n*.pth\n*.pyc\n__pycache__/" 
